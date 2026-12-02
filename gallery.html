@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NEON GALLERY</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+
+  <canvas id="canvas"></canvas>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="logo">NEON<span>ID</span></div>
+
+    <div class="nav-links">
+      <a href="index.html">PROFILE</a>
+      <a href="gallery.html" class="active">GALLERY</a>
+      <a href="timeline.html">TIMELINE</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+  </nav>
+
+  <!-- GALLERY HEADER -->
+  <header class="gallery-header">
+    <small>PERSONAL COLLECTION</small>
+    <h1>MY <span>GALLERY</span></h1>
+    <p>A collection of beautiful moments and memories.</p>
+  </header>
+
+  <!-- GALLERY GRID -->
+  <main class="gallery-container">
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <img src="pic/survival.jpg"
+             alt="Nature">
+        <div class="image-info">
+          <span>SURVIVAL</span>
+          <h3>Jungle Survival</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="pic/team.jpg"
+             alt="Night sky">
+        <div class="image-info">
+          <span>TEAMWORK</span>
+          <h3>Unexpected Reveal</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="pic/skydiving.jpg"
+             alt="Travel">
+        <div class="image-info">
+          <span>TRAVEL</span>
+          <h3>Open World</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="pic/sea.jpg"
+             alt="Ocean">
+        <div class="image-info">
+          <span>OCEAN</span>
+          <h3>Blue Horizon</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="pic/chef.jpg"
+             alt="Forest">
+        <div class="image-info">
+          <span>BUSINESS OWNER</span>
+          <h3>Home Chef</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="pic/elephants.jpg"
+             alt="Mountain">
+        <div class="image-info">
+          <span>ADVENTURE</span>
+          <h3>Elephant Riding</h3>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="close-btn" id="closeBtn">✕</button>
+  <img id="lightboxImage" src="" alt="">
+  <p id="lightboxTitle"></p>
+</div>
+
+  <footer class="gallery-footer">
+    NEON IDENTITY SYSTEM © 2026
+  </footer>
+
+  <script src="js/canvas.js"></script>
+  <script src="js/gallery.js"></script>
+
+</body>
+</html>
