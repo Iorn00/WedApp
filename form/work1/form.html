@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <form action="form_values.php" method="post">
+        <label for="name">Name</label>
+        <input id="name" name="name" required
+                placeholder="Example name">
+
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email">
+
+        <label for="age">Age</label>
+        <input type="number" name="age" id="age"
+                min="18" max="100"
+                placeholder="18-100">
+
+        <label for="date">Date</label>
+        <input type="date" name="date" id="date">
+
+
+        <fieldset><legend>Size</legend>
+            <label><input type="radio" name="size" value="small">Small</label>
+            <label><input type="radio" name="size" value="large">Large</label>
+        </fieldset>
+
+
+
+        <label for="color">Color</label>
+        <select name="color" id="color">
+            <option value="red">Red</option>
+            <option value="blue">Blue</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea name="message" id="message" rows="3"></textarea>
+        
+        <label><input type="checkbox" name="subscribe" 
+                value="yes">Subsribe (optional)</label>
+        
+        <input type="hidden" name="demo_id" value="123">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+    </form>
+</body>
+</html>

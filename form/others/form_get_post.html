@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+            <form action="process.php" method="get">
+                <h2>GET Method</h2>
+                    <div class="field">
+                        <label for="name_get">Name (GET)</label>
+                        <input id="name_get" name="name_get" required>
+                    </div>
+                        <button type="submit">Submit with GET</button>
+                    </form>
+
+            <form action="process.php" method="post">
+                <h2>POST Method</h2>
+                    <div class="field">
+                        <label for="name_post">Name (POST)</label>
+                        <input id="name_post" name="name_post" required>
+                    </div>
+                        <button type="submit">Submit with POST</button>
+                    </form>
+                    <p><a href="index.html">Lab menu</a></p>
+    </main>
+</body>
+</html>
+

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <form action="receive_form_data.php" method="get">
+        <label for="name_get">Name (GET)</label>
+            <input id="name_get" name="name_get">
+            <button>Receive</button>
+            <button formaction="check_form_data.php">Check</button>
+        </form>
+        
+        <hr>
+
+        <form action="receive_form_data.php" method="post">
+            <label for="name_post">Name (POST)</label>
+            <input id="name_post" name="name_post">
+            <button>Receive</button>
+        <button formaction="check_form_data.php">Check</button>
+    </form>
+</body>
+</html>
